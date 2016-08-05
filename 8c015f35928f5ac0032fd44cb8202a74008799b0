@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b977f3bf_6e0b1331",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 5350
+      },
+      "writtenOn": "2016-08-05T20:48:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b977f3bf_cee7c7a9",
+      "revId": "8c015f35928f5ac0032fd44cb8202a74008799b0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b977f3bf_8ee22f9f",
         "filename": "BUILD.gn",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2016-08-05T20:43:04Z",
       "side": 1,
       "message": "You can just call this libpng and skip the group.  There\u0027s no benefit to introducing an empty group.",
+      "revId": "8c015f35928f5ac0032fd44cb8202a74008799b0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b977f3bf_8e10ef5a",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 5350
+      },
+      "writtenOn": "2016-08-05T20:48:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b977f3bf_8ee22f9f",
       "revId": "8c015f35928f5ac0032fd44cb8202a74008799b0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
