@@ -8,6 +8,7 @@ config("libpng_config") {
   include_dirs = [ "." ]
   defines = []
 }
+
 # Must be in a config because of how GN orders flags (otherwise -Wall will
 # appear after this, and turn it back on).
 config("clang_warnings") {
