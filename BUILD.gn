@@ -7,7 +7,11 @@ import("//build/config/arm.gni")
 config("libpng_config") {
   include_dirs = [ "." ]
   defines = []
+  if (host_toolchain == current_toolchain) {
+    cflags = ["-fPIC"]
+  }
 }
+
 # Must be in a config because of how GN orders flags (otherwise -Wall will
 # appear after this, and turn it back on).
 config("clang_warnings") {
