@@ -8,6 +8,7 @@ config("libpng_config") {
   include_dirs = [ "." ]
   defines = []
 }
+
 # Must be in a config because of how GN orders flags (otherwise -Wall will
 # appear after this, and turn it back on).
 config("clang_warnings") {
@@ -66,8 +67,7 @@ source_set("libpng") {
   }
 
   public_configs = [ ":libpng_config" ]
-  public_deps = [
-    "//third_party/zlib",
-  ]
+  public_deps = [ "//third_party/zlib" ]
   configs += [ ":clang_warnings" ]
+  configs += [ "//build/config:Wno-conversion" ]
 }
