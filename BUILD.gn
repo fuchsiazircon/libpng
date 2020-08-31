@@ -8,11 +8,13 @@ config("libpng_config") {
   include_dirs = [ "." ]
   defines = []
 }
+
 # Must be in a config because of how GN orders flags (otherwise -Wall will
 # appear after this, and turn it back on).
 config("clang_warnings") {
   if (is_clang) {
     cflags = [
+      "-Wno-conversion",
       # libpng checks that the width is not greater than PNG_SIZE_MAX.
       # On platforms where size_t is 64-bits, this comparison will always
       # be false.
@@ -66,8 +68,6 @@ source_set("libpng") {
   }
 
   public_configs = [ ":libpng_config" ]
-  public_deps = [
-    "//third_party/zlib",
-  ]
+  public_deps = [ "//third_party/zlib" ]
   configs += [ ":clang_warnings" ]
 }
