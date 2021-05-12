@@ -16,6 +16,24 @@
       "message": "Should we be fixing or suppressing these?\nOur libpng code is really old, looks like it\u0027s from 2016.",
       "revId": "9b44a694a716dce0be9610e6396ac324aa422cd6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a728c3c_23572da7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25261
+      },
+      "writtenOn": "2021-05-12T21:49:12Z",
+      "side": 1,
+      "message": "I think fixing would be more preferable since there\u0027s only these few instances of this warning being triggered in libpng. I\u0027d do a roll from some upstream repo, but from the git log it looks like this is a fork that we normally change rather than merge. I tried to make sure that the changes made to these files are minimal and shouldn\u0027t change any logic.\n\nWe also probably don\u0027t want to suppress this warning since it\u0027s already on by default. It\u0027s just that this warning has more coverage now.",
+      "parentUuid": "f8306c14_bfcd60c3",
+      "revId": "9b44a694a716dce0be9610e6396ac324aa422cd6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
