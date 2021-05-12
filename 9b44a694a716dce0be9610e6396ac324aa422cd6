@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8306c14_bfcd60c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-05-12T21:45:16Z",
+      "side": 1,
+      "message": "Should we be fixing or suppressing these?\nOur libpng code is really old, looks like it\u0027s from 2016.",
+      "revId": "9b44a694a716dce0be9610e6396ac324aa422cd6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
