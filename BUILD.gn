@@ -80,5 +80,6 @@ source_set("libpng") {
     "//src/ui/tools/gltf_export/*",
     "//src/ui/examples/frame-compression/*",
     "//src/developer/forensics/feedback_data/*",
+    "//third_party/freetype2/*",
   ]
 }
