@@ -75,7 +75,7 @@ source_set("libpng") {
 
   # TODO(fxbug.dev/77808): pull new code for libpng before we allow it to be
   # used in more places.
-  visiblity = [
+  visibility = [
     "//src/camera/bin/factory/*",
     "//src/ui/tools/gltf_export/*",
     "//src/ui/examples/frame-compression/*",
