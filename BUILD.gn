@@ -21,6 +21,9 @@ config("clang_warnings") {
       # On platforms where size_t is 64-bits, this comparison will always
       # be false.
       "-Wno-tautological-constant-out-of-range-compare",
+
+      "-Wno-unused-but-set-parameter",
+      "-Wno-unused-but-set-variable",
     ]
   }
 }
