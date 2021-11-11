@@ -16,6 +16,7 @@ config("clang_warnings") {
     cflags = [
       "-Wno-conversion",
       "-Wno-implicit-fallthrough",
+      "-Wno-sign-compare",
 
       # libpng checks that the width is not greater than PNG_SIZE_MAX.
       # On platforms where size_t is 64-bits, this comparison will always
@@ -65,6 +66,7 @@ source_set("libpng") {
     sources += [
       "arm/arm_init.c",
       "arm/filter_neon_intrinsics.c",
+      "arm/palette_neon_intrinsics.c",
     ]
     defines += [
       "PNG_ARM_NEON_OPT=2",
