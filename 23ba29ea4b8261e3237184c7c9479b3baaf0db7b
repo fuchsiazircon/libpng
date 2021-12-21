@@ -52,6 +52,24 @@
       "parentUuid": "1f1c7a0d_aa582bbc",
       "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6d3a88c_da656c60",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-12-21T00:38:22Z",
+      "side": 1,
+      "message": "IIUC (and I\u0027m applying some heavy-handed hand-waving here) I think this is a BCID L3 requirement (prevent source code tampering).",
+      "parentUuid": "6aa71059_5cab111a",
+      "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
