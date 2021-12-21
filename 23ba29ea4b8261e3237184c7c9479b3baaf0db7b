@@ -70,6 +70,24 @@
       "parentUuid": "6aa71059_5cab111a",
       "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39b7de7f_028d2d11",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-12-21T18:45:33Z",
+      "side": 1,
+      "message": "How do you think we should proceed?\nTaking this change as it is, or resetting the repo to upstream?",
+      "parentUuid": "a6d3a88c_da656c60",
+      "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
