@@ -106,6 +106,24 @@
       "parentUuid": "39b7de7f_028d2d11",
       "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9fccd9f_1b9c63ca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-12-21T23:27:08Z",
+      "side": 1,
+      "message": "I\u0027ll merge this, then see if I can reset the repo to a clean upstream state.",
+      "parentUuid": "7319779f_147049bf",
+      "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
