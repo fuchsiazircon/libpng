@@ -34,6 +34,24 @@
       "parentUuid": "33bbe378_8058e09c",
       "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6aa71059_5cab111a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-12-21T00:36:59Z",
+      "side": 1,
+      "message": "That\u0027d be nice! But I\u0027m told we can\u0027t.\nLast I checked with nmulcahey he said even for pure mirrors (in terms of source, not hosting) he wants people to clone from upstream into a git-on-borg instance under fuchsia.googlesource.com. So our so-called pure mirrors are more like degenerate forks (forks with zero downstream changes).\nIf we could track upstream directly then up-rev\u0027ing stuff in a git submodules utopia would be a one-line change in fuchsia.git. Alas.",
+      "parentUuid": "1f1c7a0d_aa582bbc",
+      "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
