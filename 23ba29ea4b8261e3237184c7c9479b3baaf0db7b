@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33bbe378_8058e09c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46390
+      },
+      "writtenOn": "2021-12-21T00:01:12Z",
+      "side": 1,
+      "message": "Instead of deleting these files, can we point to an upstream commit in integration manifest? Or are there other forked commits we want to pick up?",
+      "revId": "23ba29ea4b8261e3237184c7c9479b3baaf0db7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
